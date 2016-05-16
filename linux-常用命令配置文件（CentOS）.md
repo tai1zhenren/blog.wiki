@@ -37,4 +37,14 @@ Welcome to the blog wiki!
     chkconfig --levels 235 mysqld on
 
 
+###文件操作
 
+    tar -xzvf  xxx-yyy.tar.gz   解压文件
+
+    rpm -iv    xxx.rpm         安装，显示安装信息
+
+    rpm -ivh xxx.rpm          安装，显示信息进度
+
+###smb服务器连接
+
+    mount -o userame=name '//ip/files' /home/income   
