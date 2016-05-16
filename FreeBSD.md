@@ -22,5 +22,6 @@
 
 ###用户权限修改
 
-   /etc/group
+    /etc/group
+
     wheel：* ：0 ：root,username
