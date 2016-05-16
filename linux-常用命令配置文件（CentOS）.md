@@ -15,4 +15,26 @@ Welcome to the blog wiki!
 
     /etc/resolv.conf
 
+###网关
+
+    /etc/syscofig/network
+
+###ssh登录
+
+    yum install opensssh  openssh-client
+
+    chkconfig sshd on
+
+###防火墙
+
+    /etc/sysconfig/iptables
+
+
+###启动级别
+
+    cat /etc/inittab       
+
+    chkconfig --levels 235 mysqld on
+
+
 
