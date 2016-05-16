@@ -25,3 +25,11 @@
     /etc/group
 
     wheel：* ：0 ：root,username
+
+###软件安装
+
+    /usr/sbin/pkg
+
+    portsnap fetch extract
+
+    pkg install xxx
