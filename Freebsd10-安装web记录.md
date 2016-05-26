@@ -23,15 +23,15 @@
     /etcrc.con    <br>
      apache24_enable="YES"  <br>
 ### php56  安装   <br>
-    #pkg install php56 mod_php56  php56-extensions   <br>
+    #pkg install php56 mod_php56  php56-extensions <br>
 -还需要在apache的配置文件httpd.conf(文件位置见上)中加入以下语句：<br>
-    DirectoryIndex index.php index.html
-    <FilesMatch "\.php$">
-        SetHandler application/x-httpd-php
-    </FilesMatch>
-    <FilesMatch "\.phps$">
-        SetHandler application/x-httpd-php-source
-    </FilesMatch>
+    DirectoryIndex index.php index.html <br>
+    <FilesMatch "\.php$">       <br>       
+        SetHandler application/x-httpd-php  <br>       
+    </FilesMatch>        <br>
+    <FilesMatch "\.phps$">    <br>
+        SetHandler application/x-httpd-php-source  <br>
+    </FilesMatch>    <br>
 
 
 
