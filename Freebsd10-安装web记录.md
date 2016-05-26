@@ -25,13 +25,14 @@
 ### php56  安装   <br>
     #pkg install php56 mod_php56  php56-extensions <br>
 -还需要在apache的配置文件httpd.conf(文件位置见上)中加入以下语句：<br>
-    DirectoryIndex index.php index.html <br>
+   {{ DirectoryIndex index.php index.html <br>
     <FilesMatch "\.php$">       <br>       
         SetHandler application/x-httpd-php  <br>       
     </FilesMatch>        <br>
     <FilesMatch "\.phps$">    <br>
         SetHandler application/x-httpd-php-source  <br>
-    </FilesMatch>    <br>
+    </FilesMatch>    
+}}<br>
 
 
 
